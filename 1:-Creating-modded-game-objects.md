@@ -44,6 +44,12 @@ commands.SetCommand("HelloWorld", (args, connection) =>
 });
 ```
 
+After defining your commands, you can call them by typing in chat `/<Mod's NameID>:<Command> [args...}`.
+
+If you don't remember what commands you have defined, calling `/GrindScript:Help <NameID>` will show them in a list. Alternatively, you can call `/<NameID>:Help`.
+
+You can also write a custom "Help" command that will take place of the implicit command list shown by `/<NameID>:Help`.
+
 You can create at most one command entry per mod.
 
 ## Curses (Arcade)
